@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimax & Alpha-Beta Sürümü</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Minimax & Alpha-Beta Sürümü</h1>
+        
+        <div class="mode-selection">
+            <button class="mode-btn active" id="humanVsAi">YZ - İnsan</button>
+            <button class="mode-btn" id="aiVsAi">YZ - YZ</button>
+            <button class="mode-btn" id="humanVsHuman">İnsan - İnsan</button>
+        </div>
+
+        <div class="difficulty-selection">
+            <button class="diff-btn" id="easy">Kolay</button>
+            <button class="diff-btn active" id="medium">Orta</button>
+            <button class="diff-btn" id="hard">Zor</button>
+        </div>
+
+        <div class="algorithm-selection">
+            <button class="algo-btn active" id="minimax">Minimax</button>
+            <button class="algo-btn" id="alphabeta">Alpha-Beta</button>
+        </div>
+
+        <div class="stats">
+            <div class="stat">Doğum Sayısı: <span id="correctMoves">0</span></div>
+            <div class="stat">Süre (ms): <span id="timeElapsed">0</span></div>
+            <div class="stat">Hamle: <span id="moveCount">0</span></div>
+        </div>
+
+        <div class="turn-indicator">
+            <span id="turnText">Sizin Sıranız (X)</span>
+        </div>
+
+        <div class="board" id="board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+
+        <div class="controls">
+            <button class="control-btn" id="undoBtn">⬅ Hamle Geri Al</button>
+            <button class="control-btn" id="scoreBtn">📊 Skor Sıfırla</button>
+            <button class="control-btn" id="newGameBtn">🎮 Yeni Oyun</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
